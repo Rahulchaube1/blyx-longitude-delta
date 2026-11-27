@@ -1,0 +1,12 @@
+{
+  "longitude_delta": {
+    "prefix": "longitude_delta",
+    "body": "longitude_delta(${1:start}, ${2:finish})",
+    "description": "Longitude Delta \u00b7 Find the shortest signed longitude change in degrees in the half-open interval from minus 180 to 180."
+  },
+  "Import longitude_delta": {
+    "prefix": "use_longitude_delta",
+    "body": "use vendor::longitude_delta::longitude_delta;",
+    "description": "Import the installed Longitude Delta module"
+  }
+}
