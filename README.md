@@ -6,6 +6,9 @@ Find the shortest signed longitude change in degrees in the half-open interval f
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-longitude-delta](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-longitude-delta.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-longitude-delta)
+
 ## Function
 
 ```blyx
